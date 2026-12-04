@@ -12,7 +12,7 @@ Application web de suivi de tâches en HTML, CSS et JavaScript.
 
 | Rôle | Branche | Fichier | Nom et prénoms | Identifiant GitHub |
 |------|---------|---------|----------------|--------------------|
-| M1 · HTML | feature-html | index.html | Prénom Nom | Ezechiel324 |
-| M2 · CSS | feature-css | style.css | Prénom Nom | Ezechiel324 |
-| M3 · JavaScript | feature-js | script.js | Prénom Nom | Ezechiel324 |
-| M4 · Intégration | feature-readme | README.md | Prénom Nom | Ezechiel324 |
+| M1 · HTML | feature-html | index.html | Ezéchiel konan | Ezechiel324 |
+| M2 · CSS | feature-css | style.css | Ezéchiel konan | Ezechiel324 |
+| M3 · JavaScript | feature-js | script.js | Ezéchiel konan | Ezechiel324 |
+| M4 · Intégration | feature-readme | README.md | Ezéchiel konan | Ezechiel324 |
